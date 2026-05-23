@@ -1,8 +1,29 @@
-html, body {
+body {
   margin: 0;
   padding: 0;
+  background: #05050a;
+  display: flex;
+  justify-content: center; /* 水平居中 */
+  align-items: center; /* 垂直居中 */
+  height: 100vh;
+  color: white;
+  font-family: '標楷體', 'DFKai-SB', 'BiauKai', 'KaiTi', serif;
+  overflow: hidden;
 }
 
 canvas {
   display: block;
+  border: 4px solid #fff;
+  max-width: 100vw;    /* 寬度最大為視窗寬度 */
+  max-height: 100vh;   /* 高度最大為視窗高度 */
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain; /* 保持比例縮放 */
+}
+
+#loading {
+  position: absolute;
+  top: 50%;
+  font-size: 32px;
+  color: #fff;
 }
